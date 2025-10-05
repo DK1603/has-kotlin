@@ -1,0 +1,20 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_appointments"
+        android:icon="@drawable/ic_appointments"
+        android:title="Manage my appointments" />
+    <item
+        android:id="@+id/nav_exp"
+        android:icon="@drawable/spec_ic"
+        android:title="Specialty explanation" />
+    <item
+        android:id="@+id/nav_contacts"
+        android:icon="@drawable/contact_ic"
+        android:title="Contacts" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/logouticon"
+        android:title="Log out" />
+</menu>
+
